@@ -56,5 +56,5 @@ Los siguientes escenarios fueron diseñados con el objetivo de validar ciertas c
 | 16 | Hacer login, ir a la vista de Page, crear una nueva Page, publicar dicha Page, ir a la vista de Page, selecionar la Page, eliminar la Page, ir a la vista de Pages. | Se espera no ver la Page en el listado. | |
 | 17 | Hacer login, ir a la vista de Page, crear una nueva Page, ir a la vista de Page, filtra page por Draft. | Se espera ver la Page en el listado de Page tipo Draft. | |
 | 18 | Hacer login, ir a la vista de Page, crear una nueva Page, Publicar la Page de forma programada, ir a la vista de Pages, filtrar por tipo programadas. | Se espera ver la Page en el listado de tipo programadas. | |
-| 19 |
-| 20 |
+| 19 | Hacer login, ir a la vista de Tags, crear una nueva tag sin el prefijo #, ir a la vista de Tags, ir a la vista de Page, crear una nueva Page, agregar el Tag previo a la Page, publicar Page, ir a la vista de Page, filtrar Page usado el tag previo. | Se espera ver la Page en el listado filtrado por el tag. | |
+| 20 | Hacer login, ir a la vista de Page, crear una nueva Page, publicar Page, ir a la vista principal, hacer click en el buscador, buscar por el titúlo del Page previo, hacer click en el resultado. | Se espera ver la Page en modo edición |.
