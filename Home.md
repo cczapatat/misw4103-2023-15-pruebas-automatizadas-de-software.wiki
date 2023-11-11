@@ -2,10 +2,10 @@
 
 Aquí se detallará los siguientes puntos:
 
-* Funcionalidades utilizadas para los escenarios de pruebas.
-* Los escenarios de pruebas.
-* Pros y Contras de las herramientas utilizaas (Kraken y Cypress).
-* Intregantes del equipo.
+* [Funcionalidades utilizadas para los escenarios de prueba.](#funcionalidades-utilizada)
+* [Los escenarios de pruebas](#Escenarios-de-pruebas).
+* [Pros y Contras de las herramientas utilizas (Kraken y Cypress).](#Pros-y-contras-de-las-herramientas-utilizas)
+* [Intregantes del equipo.](#Intregantes-del-equipo)
 
 ***
 
@@ -57,4 +57,31 @@ Los siguientes escenarios fueron diseñados con el objetivo de validar ciertas c
 | 17 | Hacer login, ir a la vista de Page, crear una nueva Page, ir a la vista de Page, filtra page por Draft. | Se espera ver la Page en el listado de Page tipo Draft. | |
 | 18 | Hacer login, ir a la vista de Page, crear una nueva Page, Publicar la Page de forma programada, ir a la vista de Pages, filtrar por tipo programadas. | Se espera ver la Page en el listado de tipo programadas. | |
 | 19 | Hacer login, ir a la vista de Tags, crear una nueva tag sin el prefijo #, ir a la vista de Tags, ir a la vista de Page, crear una nueva Page, agregar el Tag previo a la Page, publicar Page, ir a la vista de Page, filtrar Page usado el tag previo. | Se espera ver la Page en el listado filtrado por el tag. | |
-| 20 | Hacer login, ir a la vista de Page, crear una nueva Page, publicar Page, ir a la vista principal, hacer click en el buscador, buscar por el titúlo del Page previo, hacer click en el resultado. | Se espera ver la Page en modo edición |.
+| 20 | Hacer login, ir a la vista de Page, crear una nueva Page, publicar Page, ir a la vista principal, hacer click en el buscador, buscar por el titúlo del Page previo, hacer click en el resultado. | Se espera ver la Page en modo edición. | |
+
+***
+
+## Pros y Contras de las herramientas utilizas
+
+### Kraken
+
+#### Pros
+
+#### Contras
+
+### Cypress
+
+#### Pros
+
+#### Contras
+
+***
+
+## Intregantes del equipo
+
+|Integrante | Email uniandes | Usuario github |
+|-----------|----------------|----------------|
+| Jhon Muñoz | je.munozr1@uniandes.edu.co | @icgodmemAndes |
+| Cristian Eduardo Parada Criales | c.paradac@uniandes.edu.co | @cparadac |
+| Juan Carlos Torres | jc.torresm1@uniandes.edu.co | @jctorresm1 |
+| Cristian Camilo Zapata Torres | c.zapatat@uniandes.edu.co | @cczapatat |
