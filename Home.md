@@ -64,6 +64,22 @@ Los siguientes escenarios fueron diseñados con el objetivo de validar ciertas c
 
 ## Instrucciones-de-ejecucion-pruebas-Kraken
 
+- Instale el aplicativo kraken en su computador siguiendo las instrucciones que se encuentra en: https://thesoftwaredesignlab.github.io/Kraken/#installation
+- Despliegue la aplicación Ghost de forma local siguiendo este tutorial: https://misovirtual.virtual.uniandes.edu.co/codelabs/ghost-local-deployment/index.html#0
+- Descargue este repositorio ejecutando en su consola el comando 
+```
+git clone https://github.com/cczapatat/misw4103-2023-15-pruebas-automatizadas-de-software.git
+```
+- Desde la consola entre a la carpeta creada al clonar el repositorio
+- Ubique la consola dentro de la carpeta Kraken con el comando CD
+```
+cd kraken
+```
+- Dentro de la carpeta kraken del proyecto ejecute el comando npm install
+- Puede usar el comando `npx kraken-node run` ó `kraken-node run` para correr las pruebas
+- En el archivo properties.json que se encuentra dentro de la carpeta kraken debe cambiar la variable `BASE_URL` a `http://localhost:2368`.
+
+
 ## Pros y Contras de las herramientas utilizas
 
 ### Kraken
