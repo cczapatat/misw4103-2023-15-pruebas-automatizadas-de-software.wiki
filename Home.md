@@ -4,6 +4,7 @@ Aquí se detallará los siguientes puntos:
 
 * [Funcionalidades utilizadas para los escenarios de prueba.](#funcionalidades-utilizada)
 * [Los escenarios de pruebas](#Escenarios-de-pruebas).
+* [Instrucciones ejecución pruebas con Kraken](#Instrucciones-de-ejecucion-pruebas-Kraken)
 * [Pros y Contras de las herramientas utilizas (Kraken y Cypress).](#Pros-y-contras-de-las-herramientas-utilizas)
 * [Intregantes del equipo.](#Intregantes-del-equipo)
 
@@ -60,6 +61,8 @@ Los siguientes escenarios fueron diseñados con el objetivo de validar ciertas c
 | 20 | Hacer login, ir a la vista de Page, crear una nueva Page, publicar Page, ir a la vista principal, hacer click en el buscador, buscar por el titúlo del Page previo, hacer click en el resultado. | Se espera ver la Page en modo edición. | @cczapatat |
 
 ***
+
+## Instrucciones-de-ejecucion-pruebas-Kraken
 
 ## Pros y Contras de las herramientas utilizas
 
