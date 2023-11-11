@@ -49,12 +49,12 @@ Los siguientes escenarios fueron diseñados con el objetivo de validar ciertas c
 | 09 | Hacer login, ir a la vista de Post, crear un nuevo Post, Publicar Post, ir a la vista de Post, selecionar y editar Post, Eliminar Post, ir a la vista de Post. | Se espera no ver el Post en la vista de lista de Post. | |
 | 10 | Hacer login, ir a la vista de Tags, crear un nuevo Tag sin prefijo #, ir a la vista de lista de Tags. | Se esperar ver el tag listado en estado público. | |
 | 11 | Hacer login, ir a la vista de Tags, crear un nuevo Tag con prefijo #, ir a la vista de lista de Tags. | Se esperar ver el tag listado en estado interno. | |
-| 12 |
-| 13 |
-| 14 |
-| 15 |
-| 16 |
-| 17 |
-| 18 |
+| 12 | Hacer login, ir a la vista de Tags, crear un nuevo Tag de forma pública, ir a la vista de Post, crear un nuevo Post, agregar tag previo al Post, publicar Post, ir a la vista de Post, filtrar Post por el tag previo. | Se espera ver el Post en la lista con el filtro de tag. | | 
+| 13 | Hacer login, ir a la vista de Tags, crear un nuevo Tag sin usar prefijo de #, ir a la vista de Tags, selecionar el tag previo, editar el tag, eliminar el tag, ir a la vista de Tags. | Se espera no ver el tag en el listado. | |
+| 14 | Hacer login, ir a la vista de Page | Se espera no ver Pages. | |
+| 15 | Hacer login, ir a la vista de Page, crear una nueva Page, publicar dicha Page, ir a la vista de Page, | Se espera evidenciar la page previamente creada. | |
+| 16 | Hacer login, ir a la vista de Page, crear una nueva Page, publicar dicha Page, ir a la vista de Page, selecionar la Page, eliminar la Page, ir a la vista de Pages. | Se espera no ver la Page en el listado. | |
+| 17 | Hacer login, ir a la vista de Page, crear una nueva Page, ir a la vista de Page, filtra page por Draft. | Se espera ver la Page en el listado de Page tipo Draft. | |
+| 18 | Hacer login, ir a la vista de Page, crear una nueva Page, Publicar la Page de forma programada, ir a la vista de Pages, filtrar por tipo programadas. | Se espera ver la Page en el listado de tipo programadas. | |
 | 19 |
 | 20 |
