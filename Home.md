@@ -89,6 +89,8 @@ Los siguientes escenarios fueron diseñados con el objetivo de validar ciertas c
 
 5. **Documentación Limitada y Falta de Ejemplos Detallados:** La documentación de Kraken carece de una cantidad suficiente de ejemplos prácticos y detalles en los pasos de instalación. Esta falta de información adicional puede dificultar la comprensión y la implementación para los usuarios, prolongando el proceso de aprendizaje y configuración.
 
+6. **Falta de Reportes Detallados:** Kraken carece de la capacidad para generar informes detallados o estadísticas de los resultados de las pruebas ejecutadas. La ausencia de informes claros que indiquen dónde y por qué fallaron o pasaron las pruebas dificulta la identificación rápida y precisa de problemas o errores en el proceso de desarrollo. Esto puede ralentizar la resolución de problemas y la optimización del rendimiento de las pruebas.
+
 ### Cypress
 
 #### Pros
