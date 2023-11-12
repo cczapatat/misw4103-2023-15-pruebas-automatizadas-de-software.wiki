@@ -67,6 +67,16 @@ Los siguientes escenarios fueron diseñados con el objetivo de validar ciertas c
 
 #### Pros
 
+1. **Automatización Avanzada:** Kraken es una herramienta de pruebas de extremo a extremo (E2E) que realiza pruebas automatizadas en aplicaciones Android y web. Permite la validación exhaustiva de escenarios complejos que implican interacciones entre múltiples usuarios, lo que agiliza el proceso de verificación de funcionalidades críticas.
+
+2. **Testing sin Acceso al Código Fuente:** Funciona en un enfoque de "Caja Negra", lo que significa que no necesita acceder al código fuente de la aplicación. Esto posibilita las pruebas mediante el archivo APK de Android y las URLs de las páginas web, ofreciendo flexibilidad y capacidad de prueba independientemente del acceso al código fuente.
+
+3. **Coordinación de Comunicación entre Dispositivos:** Kraken emplea un protocolo de señalización que permite la coordinación efectiva de la comunicación entre varios dispositivos. Este enfoque es fundamental para validar escenarios complejos que involucran la interacción y colaboración entre diferentes aplicaciones y usuarios.
+
+4. **Pruebas de Escenarios Diversos:** En un entorno donde las aplicaciones gestionan interacciones entre usuarios, versiones diferentes de una aplicación o incluso aplicaciones completamente distintas, Kraken permite la verificación exhaustiva de todas estas posibles interacciones, garantizando una cobertura de prueba integral.
+
+5. **Escala y Compatibilidad:** Parcialmente respaldado por una Beca de Investigación de Google Latin America, Kraken está diseñado para escalar y ser compatible con diversas plataformas. Esto significa que puede adaptarse a entornos tecnológicos variados, proporcionando un conjunto de herramientas robustas y adaptadas para pruebas en distintos contextos.
+
 #### Contras
 
 ### Cypress
