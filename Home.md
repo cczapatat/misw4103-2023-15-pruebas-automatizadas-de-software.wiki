@@ -4,7 +4,6 @@ Aquí se detallará los siguientes puntos:
 
 * [Funcionalidades utilizadas para los escenarios de prueba.](#funcionalidades-utilizada)
 * [Los escenarios de pruebas](#Escenarios-de-pruebas).
-* [Instrucciones ejecución pruebas con Kraken](#Instrucciones-de-ejecucion-pruebas-Kraken)
 * [Pros y Contras de las herramientas utilizas (Kraken y Cypress).](#Pros-y-contras-de-las-herramientas-utilizas)
 * [Intregantes del equipo.](#Intregantes-del-equipo)
 
@@ -61,24 +60,6 @@ Los siguientes escenarios fueron diseñados con el objetivo de validar ciertas c
 | 20 | Hacer login, ir a la vista de Page, crear una nueva Page, publicar Page, ir a la vista principal, hacer click en el buscador, buscar por el titúlo del Page previo, hacer click en el resultado. | Se espera ver la Page en modo edición. | @cczapatat |
 
 ***
-
-## Instrucciones-de-ejecucion-pruebas-Kraken
-
-- Instale el aplicativo kraken en su computador siguiendo las instrucciones que se encuentra en: https://thesoftwaredesignlab.github.io/Kraken/#installation
-- Despliegue la aplicación Ghost de forma local siguiendo este tutorial: https://misovirtual.virtual.uniandes.edu.co/codelabs/ghost-local-deployment/index.html#0
-- Descargue este repositorio ejecutando en su consola el comando 
-```
-git clone https://github.com/cczapatat/misw4103-2023-15-pruebas-automatizadas-de-software.git
-```
-- Desde la consola entre a la carpeta creada al clonar el repositorio
-- Ubique la consola dentro de la carpeta Kraken con el comando CD
-```
-cd kraken
-```
-- Dentro de la carpeta kraken del proyecto ejecute el comando npm install
-- Puede usar el comando `npx kraken-node run` ó `kraken-node run` para correr las pruebas
-- En el archivo properties.json que se encuentra dentro de la carpeta kraken debe cambiar la variable `BASE_URL` a `http://localhost:2368`.
-
 
 ## Pros y Contras de las herramientas utilizas
 
