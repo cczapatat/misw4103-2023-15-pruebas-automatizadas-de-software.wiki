@@ -98,7 +98,7 @@ Los siguientes escenarios fueron diseñados con el objetivo de validar ciertas c
 
 2. Ejecutar Cypress mediante directamente en el navegador es muy intuitivo. Adicional el set de pruebas puede ser ejecutados en modo headless lo que hace que la ejecución de las pruebas sea más rapido que algunos otros marcos de prueba.
 
-3 Mediante la ejecución de pruebas directamente en el navegador, se puede realizar depuración en tiempo real y la visualización de cada paso de la prueba mientras se ejecuta. Adicional, Ofrece una vista en tiempo real del DOM durante la ejecución de las pruebas, lo que tambien facilita la depuración.
+3. Mediante la ejecución de pruebas directamente en el navegador, se puede realizar depuración en tiempo real y la visualización de cada paso de la prueba mientras se ejecuta. Adicional, Ofrece una vista en tiempo real del DOM durante la ejecución de las pruebas, lo que tambien facilita la depuración.
 
 4. Tiene una API sencilla y fácil de usar que facilita la escritura y el mantenimiento de pruebas y por ende la curva de aprendizaje es menor en comparación a otros marcos de prueba. 
 
