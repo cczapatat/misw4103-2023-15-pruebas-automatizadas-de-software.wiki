@@ -94,10 +94,31 @@ Los siguientes escenarios fueron diseñados con el objetivo de validar ciertas c
 ### Cypress
 
 #### Pros
+1. Al ser un framework considerado como “built-in tools“ tiene todas las herramientas necesarias para comenzar a automatizar inmediatamente.
+
+2. Ejecutar Cypress mediante directamente en el navegador es muy intuitivo. Adicional el set de pruebas puede ser ejecutados en modo headless lo que hace que la ejecución de las pruebas sea más rapido que algunos otros marcos de prueba.
+
+3 Mediante la ejecución de pruebas directamente en el navegador, se puede realizar depuración en tiempo real y la visualización de cada paso de la prueba mientras se ejecuta. Adicional, Ofrece una vista en tiempo real del DOM durante la ejecución de las pruebas, lo que tambien facilita la depuración.
+
+4. Tiene una API sencilla y fácil de usar que facilita la escritura y el mantenimiento de pruebas y por ende la curva de aprendizaje es menor en comparación a otros marcos de prueba. 
+
+5. Realiza automáticamente capturas de pantalla en caso de fallo, facilitando la identificación y resolución de problemas de las pruebas.
+
+6. Para poder ejecutar y empezar a usar Cypress se realiza una configuración sencilla sin necesidad de instalación de controladores externos. Además es robusto ya que los pasos de configuración son los mismos sin depender del sistema operativo en el que se esté instalando. 
+
+7. Cypress tiene una comunidad activa que comparte información, soluciona problemas y contribuye al desarrollo continuo del marco.
 
 #### Contras
 
-***
+1. Aunque Cypress es compatible con varios navegadores, su soporte aún puede ser considerado limitado en comparación con otros marcos de prueba. Adicional, no es compatible con versiones antiguas de navegadores, lo que podría ser un problema si se requiere probar en entornos con tecnologias antiguas.
+
+2. Si bien en este caso se ejecutaron 20 escenarios de pruebas, según varios comentarios y posts de la comunidad, se ha podido comprobar que  en aplicaciones web grandes y complejas, Cypress a veces puede enfrentar problemas de rendimiento o estabilidad.
+
+3. En comparación a otros marcos de pruebas, la integración de Cypress con algunas herramientas de integración continua puede no ser tan fluida.
+
+4. Cypress está diseñado principalmente para pruebas de aplicaciones web, y no proporciona un soporte robusto para pruebas de aplicaciones móviles. 
+
+5. Cypress no es 100% open source, por lo que segun la comunidad, la licencia de Cypress puede ser restrictiva para algunos proyectos.
 
 ## Intregantes del equipo
 
