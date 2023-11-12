@@ -79,6 +79,16 @@ Los siguientes escenarios fueron diseñados con el objetivo de validar ciertas c
 
 #### Contras
 
+1. **Proceso de Instalación Complejo:** La instalación de Kraken puede ser complicada debido a la necesidad de configurar el Android SDK, establecer variables de entorno, y en particular, en sistemas Windows, puede requerir pasos adicionales. Esto puede dificultar la configuración inicial para algunos usuarios.
+
+2. **Dependencia de Versiones Específicas de Node:** La dependencia de versiones específicas de Node, como la 16.20.2, limita la flexibilidad de los usuarios, lo que puede resultar en conflictos con otras aplicaciones o librerías que podrían requerir diferentes versiones de Node.js.
+
+3. **Problemas de Ejecución en Windows:** En comparación con sistemas UNIX, la ejecución en Windows puede presentar dificultades, ya que no todos los features se ejecutan correctamente, a menudo requiriendo una ejecución manual de cada uno. Esta disparidad entre sistemas operativos puede generar inconsistencias y pérdida de tiempo en entornos Windows.
+
+4. **Complejidad en la Implementación de Funciones:** El proceso de encapsular pasos en JavaScript para definir comandos como 'When' o 'Then' requiere un sólido conocimiento de WebDriver.IO y JavaScript. Esto puede representar una curva de aprendizaje significativa y un desafío para aquellos con menos experiencia en estas tecnologías.
+
+5. **Documentación Limitada y Falta de Ejemplos Detallados:** La documentación de Kraken carece de una cantidad suficiente de ejemplos prácticos y detalles en los pasos de instalación. Esta falta de información adicional puede dificultar la comprensión y la implementación para los usuarios, prolongando el proceso de aprendizaje y configuración.
+
 ### Cypress
 
 #### Pros
