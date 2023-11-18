@@ -2,6 +2,7 @@
 
 Aquí se detallará los siguientes puntos:
 
+* [Video]()
 * [Evidencias Reporte](#Evidencias)
 * [Funcionalidades utilizadas para los escenarios de prueba.](#funcionalidades-utilizada)
 * [Los escenarios de pruebas](#Escenarios-de-pruebas).
