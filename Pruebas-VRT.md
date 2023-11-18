@@ -1,4 +1,4 @@
-## Reporte de Pruebas VRT**
+## Reporte de Pruebas VRT
 
 Aquí se detallará los siguientes puntos:
 
@@ -12,30 +12,26 @@ Aquí se detallará los siguientes puntos:
 
 ## Funcionalidades utilizada
 
-Para la selección de las siguientes funcionalidades se dió importancía a la experiencia de actividades previas como fueron las pruebas exploratorias de semana 1 y las actividades relacionadas a la generación de presupuesto y estrategía de pruebas.
+Las siguientes son las funcionalidades de la ABP utilizadas esta semana para ejecutar las pruebas VRT:
 
 | Funcionalidad |
 |---------------|
-| |
-| |
-| |
-| |
-| |
-| |
-| |
-| |
-| |
-| |
-| |
-| |
+| Login |
+| Logout |
+| Crear un Post |
+| Editar un Post |
+| Eliminar un Post |
+| Listar Posts de forma simple y con filtros |
+| Crea un Tag |
+| Listar Tags |
 
 ***
 
 ## Escenarios de pruebas seleccionados para VRT.
 
-Los siguientes escenarios fueron los que seleccionamos .
+Una vez ajustamos los escenarios que construimos durante la semana 5 para que pudieran ser ejecutados en la **version v5.8.0 de ghost**, se seleccionaron los siguientes para la ejecución de pruebas VRT:
 
-**Consideración**, para la ejecución de cada escenario se establecieron pasos previos y pasos finales, los pasos previos involucran hacer login, limpiar información previa (post, pages, tags), ubicarnos en la vista principal.
+**Consideración**, tal y como se mencionó en la semana 5, para la ejecución de cada escenario se establecieron pasos previos y pasos finales, los pasos previos involucran hacer login, limpiar información previa (post, pages, tags), ubicarnos en la vista principal.
 
 | #  | Descripción | Resultado Esperado | Responsable |
 |----|-------------|--------------------|-------------|
@@ -43,22 +39,12 @@ Los siguientes escenarios fueron los que seleccionamos .
 | 02 | Hacer login, ir a la vista de Post, crear un nuevo Post, publicar dicho Post, ir a la vista de Posts, | Se espera evidenciar el post previamente creado. | @cparadac |
 | 03 | Hacer login, ir a la vista de Post, crear un nuevo Post, publicar dicho Post, ir a la vista de Posts, validar la existencia del Post, Eliminar el Post, volver a la vista de Posts | Se espera no ver Posts. | @jctorresm1 |
 | 04 | Hacer login, ir a la vista de Post, crear un nuevo Post, ir a la vista de Post, ir a la vista de Post tipo Draft. | Se espera ver un post listado en formato draft. | @jctorresm1 |
-| 05 | Hacer login, ir a la vista de Post, crear un nuevo Post, Publicar de forma programa el Post, ir a la vista de Post programados. | Se espera ver dicho Post en la vista de programdos. | @cparadac |
+| 05 | Hacer login, ir a la vista de Post, crear un nuevo Post, Publicar de forma programa el Post, ir a la vista de Post programados. | Se espera ver dicho Post en la vista de programados. | @cparadac |
 | 06 | Hacer login, ir a la vista de Post, crear un nuevo Post, ir a la vista de Post, ir a la vista de Post tipo Draft, selecionar el post y editar, publicar el post, ir a la vista de Post, ir a la vista de Post tipo Draft. | Se espera no ver el Post en la lista de Draft. | @icgodmemAndes |
 | 07 | Hacer login, ir a la vista de Post, crear un nuevo Post, Publicar de forma programada el Post, ir a la vista de Post tipo programados, validar la existencia del Post, editar el Post, Cancelar la publicación del Post, ir a la vista de Post, ir a la vista de Post programados. | Se espera no ver un Post en la lista de programados. | @cczapatat |
 | 08 | Hacer login, ir a la vista de Post, agregar un nuevo Post, ir a la vista de Post Draft, selecionar Post, editar Post, Publicar de forma programada, ir a la vista de Post, ir a la vista de Post tipo Draft. | Se espera no ver el Post en esta vista. | @cczapatat |
 | 09 | Hacer login, ir a la vista de Post, crear un nuevo Post, Publicar Post, ir a la vista de Post, selecionar y editar Post, Eliminar Post, ir a la vista de Post. | Se espera no ver el Post en la vista de lista de Post. | @icgodmemAndes |
 | 10 | Hacer login, ir a la vista de Tags, crear un nuevo Tag sin prefijo #, ir a la vista de lista de Tags. | Se esperar ver el tag listado en estado público. | @jctorresm1 |
-| 11 | Hacer login, ir a la vista de Tags, crear un nuevo Tag con prefijo #, ir a la vista de lista de Tags. | Se esperar ver el tag listado en estado interno. | @icgodmemAndes |
-| 12 | Hacer login, ir a la vista de Tags, crear un nuevo Tag de forma pública, ir a la vista de Post, crear un nuevo Post, agregar tag previo al Post, publicar Post, ir a la vista de Post, filtrar Post por el tag previo. | Se espera ver el Post en la lista con el filtro de tag. | @cczapatat | 
-| 13 | Hacer login, ir a la vista de Tags, crear un nuevo Tag sin usar prefijo de #, ir a la vista de Tags, selecionar el tag previo, editar el tag, eliminar el tag, ir a la vista de Tags. | Se espera no ver el tag en el listado. | @icgodmemAndes |
-| 14 | Hacer login, ir a la vista de Page | Se espera no ver Pages. | @cparadac |
-| 15 | Hacer login, ir a la vista de Page, crear una nueva Page, publicar dicha Page, ir a la vista de Page, | Se espera evidenciar la page previamente creada. | @cparadac |
-| 16 | Hacer login, ir a la vista de Page, crear una nueva Page, publicar dicha Page, ir a la vista de Page, selecionar la Page, eliminar la Page, ir a la vista de Pages. | Se espera no ver la Page en el listado. | @icgodmemAndes |
-| 17 | Hacer login, ir a la vista de Page, crear una nueva Page, ir a la vista de Page, filtra page por Draft. | Se espera ver la Page en el listado de Page tipo Draft. | @jctorresm1 |
-| 18 | Hacer login, ir a la vista de Page, crear una nueva Page, Publicar la Page de forma programada, ir a la vista de Pages, filtrar por tipo programadas. | Se espera ver la Page en el listado de tipo programadas. | @cczapatat |
-| 19 | Hacer login, ir a la vista de Tags, crear una nueva tag sin el prefijo #, ir a la vista de Tags, ir a la vista de Page, crear una nueva Page, agregar el Tag previo a la Page, publicar Page, ir a la vista de Page, filtrar Page usado el tag previo. | Se espera ver la Page en el listado filtrado por el tag. | @jctorresm1 |
-| 20 | Hacer login, ir a la vista de Page, crear una nueva Page, publicar Page, ir a la vista principal, hacer click en el buscador, buscar por el titúlo del Page previo, hacer click en el resultado. | Se espera ver la Page en modo edición. | @cczapatat |
 
 ***
 
