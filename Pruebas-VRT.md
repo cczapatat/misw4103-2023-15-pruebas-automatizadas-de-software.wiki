@@ -1,4 +1,4 @@
-## Reporte de Pruebas VRT**!
+## Reporte de Pruebas VRT**
 
 Aquí se detallará los siguientes puntos:
 
