@@ -2,7 +2,7 @@
 
 Aquí se detallará los siguientes puntos:
 
-* [Video]()
+* [Video](https://uniandes-my.sharepoint.com/:v:/g/personal/c_zapatat_uniandes_edu_co/EX9CekpxZoxGnh_jmBUBuKEBnTIG6AEukxO4ySjG_0G7Ig?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=aYIKfY)
 * [Evidencias Reporte](#Evidencias)
 * [Funcionalidades utilizadas para los escenarios de prueba.](#funcionalidades-utilizada)
 * [Los escenarios de pruebas](#Escenarios-de-pruebas).
