@@ -54,31 +54,31 @@ Una vez ajustamos los escenarios que construimos durante la semana 5 para que pu
 
 #### Pros
 
-1. **Configuración Sencilla y Rápida: ** La simplicidad en la configuración de ResembleJS facilita la adopción y puesta en marcha del proceso de pruebas visuales.
-2. **Metodología Iterativa para Comparaciones: **La orientación hacia iteraciones en la metodología de ResembleJS facilita la realización de comparaciones visuales de manera estructurada y repetitiva.
-3. **Compatibilidad con Múltiples Navegadores: ** La capacidad de ejecución en múltiples navegadores amplía el alcance de las pruebas visuales, asegurando una mayor cobertura y confiabilidad.
-4. **Compatibilidad con Cualquier Framework de JavaScript: **La versatilidad para integrarse con cualquier framework de JavaScript brinda flexibilidad a los equipos de desarrollo, permitiéndoles utilizar sus herramientas preferidas.
+1. **Configuración Sencilla y Rápida:** La simplicidad en la configuración de ResembleJS facilita la adopción y puesta en marcha del proceso de pruebas visuales.
+2. **Metodología Iterativa para Comparaciones:** La orientación hacia iteraciones en la metodología de ResembleJS facilita la realización de comparaciones visuales de manera estructurada y repetitiva.
+3. **Compatibilidad con Múltiples Navegadores:** La capacidad de ejecución en múltiples navegadores amplía el alcance de las pruebas visuales, asegurando una mayor cobertura y confiabilidad.
+4. **Compatibilidad con Cualquier Framework de JavaScript:** La versatilidad para integrarse con cualquier framework de JavaScript brinda flexibilidad a los equipos de desarrollo, permitiéndoles utilizar sus herramientas preferidas.
 
 #### Contras
 
-1.**Generación Manual de Reportes HTML **: La necesidad de generar manualmente los informes HTML podría resultar en una carga adicional para los usuarios, sugiriendo la posible mejora de una generación automática.
+1.**Generación Manual de Reportes HTML**: La necesidad de generar manualmente los informes HTML podría resultar en una carga adicional para los usuarios, sugiriendo la posible mejora de una generación automática.
 
-2.**Validación Manual de Resultados **: La dependencia de la validación manual para establecer si la prueba falla o pasa podría aumentar el riesgo de interpretaciones subjetivas y ralentizar el proceso de corrección.
+2.**Validación Manual de Resultados**: La dependencia de la validación manual para establecer si la prueba falla o pasa podría aumentar el riesgo de interpretaciones subjetivas y ralentizar el proceso de corrección.
 
-3.**Documentación Insuficiente **: La falta de documentación puede representar un desafío para nuevos usuarios, lo que destaca la importancia de una documentación más completa y accesible.
+3.**Documentación Insuficiente**: La falta de documentación puede representar un desafío para nuevos usuarios, lo que destaca la importancia de una documentación más completa y accesible.
 
 ### Backstop JS
 
 #### Pros
-1.**Generación Automática de Reportes VRT: ** La capacidad de BackstopJS para generar automáticamente informes de pruebas visuales simplifica la revisión y comprensión de los resultados.
+1.**Generación Automática de Reportes VRT:** La capacidad de BackstopJS para generar automáticamente informes de pruebas visuales simplifica la revisión y comprensión de los resultados.
 
-2.**Validación Automática en Pruebas VRT: ** La validación automática de pruebas visuales contribuye a una mayor fiabilidad y confianza en los resultados, reduciendo la carga de trabajo manual.
+2.**Validación Automática en Pruebas VRT:** La validación automática de pruebas visuales contribuye a una mayor fiabilidad y confianza en los resultados, reduciendo la carga de trabajo manual.
 
-3.**Integración Sencilla en CI/CD: ** La facilidad de integración en entornos de Integración Continua/Despliegue Continuo (CI/CD) mejora la eficiencia y la rapidez del proceso de desarrollo.
+3.**Integración Sencilla en CI/CD:** La facilidad de integración en entornos de Integración Continua/Despliegue Continuo (CI/CD) mejora la eficiencia y la rapidez del proceso de desarrollo.
 
-4.**Adaptabilidad al Motor de Pruebas Necesario: **La capacidad para ajustarse al motor de pruebas necesario brinda una mayor flexibilidad, permitiendo a los equipos adaptarse a sus preferencias.
+4.**Adaptabilidad al Motor de Pruebas Necesario:** La capacidad para ajustarse al motor de pruebas necesario brinda una mayor flexibilidad, permitiendo a los equipos adaptarse a sus preferencias.
 
-5.**Personalización del Tamaño de Pantalla: ** La capacidad de personalizar el tamaño de pantalla mejora la versatilidad de las pruebas, asegurando una cobertura más realista.
+5.**Personalización del Tamaño de Pantalla:** La capacidad de personalizar el tamaño de pantalla mejora la versatilidad de las pruebas, asegurando una cobertura más realista.
 
 
 #### Contras
