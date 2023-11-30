@@ -7,7 +7,7 @@ Aquí se detallará los siguientes puntos:
 * [Los escenarios de pruebas](#Escenarios-de-pruebas).
 * [Pros y Contras de las herramientas utilizas (Kraken y Cypress).](#Pros-y-contras-de-las-herramientas-utilizas)
 * [Intregantes del equipo.](#Intregantes-del-equipo)
-* (Pruebas VRT)[Pruebas-VRT]
+* (Pruebas VRT)[https://github.com/cczapatat/misw4103-2023-15-pruebas-automatizadas-de-software/wiki/Pruebas-VRT]
 
 ***
 
