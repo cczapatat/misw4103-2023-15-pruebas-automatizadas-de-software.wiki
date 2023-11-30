@@ -6,7 +6,7 @@ Aquí se detallará los siguientes puntos:
 * [Evidencias Reporte](#Evidencias)
 * [Funcionalidades utilizadas para los escenarios de prueba.](#funcionalidades-utilizada)
 * [Los escenarios de pruebas](#Escenarios-de-pruebas).
-* [Pros y Contras de las herramientas utilizas (Kraken y Cypress).](#Pros-y-contras-de-las-herramientas-utilizas)
+* [Pros y Contras de las herramientas utilizas (ResembleJS y Backstop JS).](#Pros-y-contras-de-las-herramientas-utilizas)
 * [Intregantes del equipo.](#Intregantes-del-equipo)
 
 ***
